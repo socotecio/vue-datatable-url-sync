@@ -1,4 +1,10 @@
 # vue-datatable-url-sync
+
+> [!IMPORTANT]
+> **This project is in maintenance-only mode.**
+> No new features are planned. We may still release critical fixes, but we can't guarantee a response to issues and pull requests.
+> This repository will eventually be archived. Published versions will stay available on npm, and the license allows you to fork the project.
+
 Synchronize your datatable filter, ordering and options with the query params. In Vue2 and Vue3 with the composition api !
 
 # Goal and explanation
